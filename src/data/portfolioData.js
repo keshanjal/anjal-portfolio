@@ -10,7 +10,7 @@ export const portfolioData = {
     location: 'Prayagraj, Uttar Pradesh, India',
     availability: 'Open to SDET, QA Automation & AI QA • Immediate Joiner',
     footerEyebrow: 'OPEN TO SDET, API AUTOMATION & AI QA ROLES • IMMEDIATE JOINER',
-    email: 'anjalkesarwaniinfo@gmail.com',
+    email: 'anjal.kesarwani2003@gmail.com',
     phone: '+91-7860090051',
     resumePath: '/Anjal_Resume.pdf',
     socials: {
