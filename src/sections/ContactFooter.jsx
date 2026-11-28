@@ -87,14 +87,18 @@ export default function ContactFooter() {
           </a>
 
           <a
-            href={profile.resumePath}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
-          >
-            <FileText className="h-4 w-4" />
-            <span>View Resume</span>
-          </a>
+  href="/resume"
+  onClick={(e) => {
+    if (onNavigate) {
+      e.preventDefault();
+      onNavigate('/resume');
+    }
+  }}
+  className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+>
+  <FileText className="h-4 w-4" />
+  <span>View Resume</span>
+</a>
         </div>
 
         {/* Location & Click-to-Call / Copy Phone */}

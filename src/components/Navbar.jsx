@@ -67,14 +67,18 @@ export default function Navbar() {
           </button>
 
           <a
-            href={portfolioData.profile.resumePath}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg bg-brand-navy px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500"
-          >
-            <FileText className="h-3.5 w-3.5" />
-            <span>Resume</span>
-          </a>
+  href="/resume"
+  onClick={(e) => {
+    if (onNavigate) {
+      e.preventDefault();
+      onNavigate('/resume');
+    }
+  }}
+  className="inline-flex items-center gap-2 rounded-lg bg-brand-navy px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500"
+>
+  <FileText className="h-3.5 w-3.5" />
+  <span>Resume</span>
+</a>
 
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
