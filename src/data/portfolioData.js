@@ -2,7 +2,7 @@ export const portfolioData = {
   profile: {
     name: 'Anjal Kesarwani',
     initials: 'AK',
-    role: 'QA Engineer & SDET – REST API Automation (Postman/Python) • Functional & Mobile QA • AI/LLM Evaluation',
+    role: 'QA Engineer & SDET – REST API Automation (Postman/Python) • Functional Web & Mobile QA • AI/LLM Evaluation',
     subheadline:
       'QA & Automation Engineer with ~1.5 years of experience in end-to-end Web and Android testing, REST API validation, and Postman test scripting. Backed by 750+ solved DSA problems and hands-on experience building and validating RAG and LLM applications with Python and FastAPI—bringing strong API, backend, and AI quality engineering to every release.',
     aboutHook:
