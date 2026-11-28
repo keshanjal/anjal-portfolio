@@ -8,7 +8,7 @@ export const portfolioData = {
     aboutHook:
       'With 1.5 years of SDET experience across UI Automation, API automation, MongoDB validation, and RAG/LLM testing—backed by 750+ DSA problems—I help teams ship reliable releases from day one.',
     location: 'Prayagraj, Uttar Pradesh, India',
-    availability: 'Open to SDET, Automation &AI Testing Roles • Immediate Joiner',
+    availability: 'Open to SDET, Automation & AI Testing Roles • Immediate Joiner',
     footerEyebrow: 'OPEN TO SDET, AUTOMATION & AI Testing Roles • IMMEDIATE JOINER',
     email: 'anjalkesarwaniinfo@gmail.com',
     phone: '+91-7860090051',
