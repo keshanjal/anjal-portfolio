@@ -4,9 +4,9 @@ export const portfolioData = {
     initials: 'AK',
     role: 'SDET •  Automation Engineer • Backend & AI Testing',
     subheadline:
-      'SDET with 1.5+ years of experience automating REST APIs, UI automation, validating MongoDB persistence, and testing Web/Android releases—backed by 750+ solved DSA problems and full-stack RAG/LLM systems.',
+      'SDET with 1.5 years of experience automating REST APIs, UI automation, validating MongoDB persistence, and testing Web/Android releases—backed by 750+ solved DSA problems and full-stack RAG/LLM systems.',
     aboutHook:
-      'With 1.5+ years of SDET experience across UI Automation, API automation, MongoDB validation, and RAG/LLM testing—backed by 750+ DSA problems—I help teams ship reliable releases from day one.',
+      'With 1.5 years of SDET experience across UI Automation, API automation, MongoDB validation, and RAG/LLM testing—backed by 750+ DSA problems—I help teams ship reliable releases from day one.',
     location: 'Prayagraj, Uttar Pradesh, India',
     availability: 'Open to SDET, Automation &AI Testing Roles • Immediate Joiner',
     footerEyebrow: 'OPEN TO SDET, AUTOMATION & AI Testing Roles • IMMEDIATE JOINER',
@@ -28,7 +28,7 @@ export const portfolioData = {
     },
     {
       label: 'Applied AI Systems',
-      value: '2+ Live',
+      value: '2 Live',
       detail: 'RAG Pipelines, LLMs & Extensions',
     },
     {
