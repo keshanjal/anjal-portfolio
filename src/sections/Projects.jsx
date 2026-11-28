@@ -10,15 +10,19 @@ export default function Projects() {
         <div className="flex items-center gap-2.5">
           <Sparkles className="h-5 w-5 text-brand-navy dark:text-blue-400" />
           <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
-            Featured AI & Full-Stack Systems
+            Featured Systems & Validation Case Studies
           </h2>
         </div>
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-          Production-deployed RAG and LLM applications—toggle between system architecture and QA / AI evaluation checks on each card.
+          Deployed AI applications and backend validation frameworks—switch tabs for edge-case checks or click{' '}
+          <span className="font-mono text-xs font-semibold text-blue-600 dark:text-blue-400">
+            Data Flow
+          </span>{' '}
+          to inspect the end-to-end lifecycle.
         </p>
       </div>
 
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {portfolioData.projects.map((project) => (
           <ProjectCard key={project.title} project={project} />
         ))}
