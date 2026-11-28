@@ -62,7 +62,7 @@ export default function ContactFooter() {
           {profile.footerEyebrow}
         </p>
         <h2 className="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl dark:text-white">
-          Looking for an SDET who validate APIs, web/mobile releases & AI systems?
+          Looking for an SDET who validates APIs, web/mobile releases & AI systems?
         </h2>
         <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-slate-600 dark:text-slate-400">
           {profile.aboutHook}

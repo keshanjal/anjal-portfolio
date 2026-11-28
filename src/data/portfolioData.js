@@ -6,7 +6,7 @@ export const portfolioData = {
     subheadline:
       'SDET with 1.5 years of experience automating REST APIs, UI automation, validating MongoDB persistence, and testing Web/Android releases—backed by 750+ solved DSA problems and full-stack RAG/LLM systems.',
     aboutHook:
-      'With 1.5 years of SDET experience across UI Automation, API automation, MongoDB validation, and RAG/LLM testing—backed by 750+ DSA problems—I help teams ship reliable releases from day one.',
+      'Bringing 1.5 years of SDET experience across UI & API automation, MongoDB validation, and RAG/LLM testing, along with 750+ solved DSA problems. I’d love to connect and explore how I can support your team’s release quality.',
     location: 'Prayagraj, Uttar Pradesh, India',
     availability: 'Open to SDET, Automation & AI Testing Roles • Immediate Joiner',
     footerEyebrow: 'OPEN TO SDET, AUTOMATION & AI Testing Roles • IMMEDIATE JOINER',
