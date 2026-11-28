@@ -62,7 +62,7 @@ export default function ContactFooter() {
           {profile.footerEyebrow}
         </p>
         <h2 className="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl dark:text-white">
-          Looking for an SDET who tests APIs, web/mobile releases & AI systems?
+          Looking for an SDET who validate APIs, web/mobile releases & AI systems?
         </h2>
         <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-slate-600 dark:text-slate-400">
           {profile.aboutHook}
@@ -140,7 +140,7 @@ export default function ContactFooter() {
 
       {/* Bottom Footer Bar: Identity + Section Links + Social Icons + Back to Top */}
       <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-slate-200/80 pt-6 text-xs text-slate-500 md:flex-row dark:border-slate-800/80 dark:text-slate-400">
-        <p>© 2026 {profile.name} • SDET, API Automation & AI QA Engineer</p>
+      <p>© 2026 {profile.name} • SDET — API Automation, Backend & AI Testing</p>
 
         {/* Quick Section Navigation */}
         <nav aria-label="Footer navigation" className="flex flex-wrap items-center justify-center gap-4 font-medium">

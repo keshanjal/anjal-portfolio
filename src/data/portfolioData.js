@@ -2,14 +2,14 @@ export const portfolioData = {
   profile: {
     name: 'Anjal Kesarwani',
     initials: 'AK',
-    role: 'QA Engineer & SDET – REST API Automation (Postman/Python) • Functional Web & Mobile QA • AI/LLM Evaluation',
+    role: 'SDET • API Automation (Postman/Python) • Backend & AI Testing',
     subheadline:
-      'QA & Automation Engineer with ~1.5 years of experience in end-to-end Web and Android testing, REST API validation, and Postman test scripting. Backed by 750+ solved DSA problems and hands-on experience building and validating RAG and LLM applications with Python and FastAPI—bringing strong API, backend, and AI quality engineering to every release.',
+      'SDET with 1.5+ years of experience automating REST APIs, validating MongoDB persistence, and testing Web/Android releases—backed by 750+ solved DSA problems and full-stack RAG/LLM systems.',
     aboutHook:
-      'With ~1.5 years of QA experience across Android, Web, and REST API automation—backed by 750+ DSA problems and hands-on RAG/LLM project validation—I help engineering teams ship reliable, bug-free releases from day one.',
+      'With 1.5+ years of SDET experience across API automation, MongoDB validation, and RAG/LLM testing—backed by 750+ DSA problems—I help teams ship reliable releases from day one.',
     location: 'Prayagraj, Uttar Pradesh, India',
-    availability: 'Open to SDET, QA Automation & AI QA • Immediate Joiner',
-    footerEyebrow: 'OPEN TO SDET, API AUTOMATION & AI QA ROLES • IMMEDIATE JOINER',
+    availability: 'Open to SDET & AI Testing Roles • Immediate Joiner',
+    footerEyebrow: 'OPEN TO SDET & API AUTOMATION ROLES • IMMEDIATE JOINER',
     email: 'anjalkesarwaniinfo@gmail.com',
     phone: '+91-7860090051',
     resumePath: '/Anjal_Resume.pdf',
@@ -24,7 +24,7 @@ export const portfolioData = {
     {
       label: 'SDET Experience',
       value: '1 Yr 5 Mos',
-      detail: 'Web, Android & REST API QA',
+      detail: 'API, Backend & Mobile Testing',
     },
     {
       label: 'Applied AI Systems',
@@ -77,12 +77,12 @@ export const portfolioData = {
   experience: [
     {
       company: 'Speed Radio',
-      role: 'QA Engineer / SDET',
+      role: 'SDET',
       period: 'Aug 2025 – Nov 2026 • Immediate Joiner',
       location: 'Remote / India',
       type: 'Full-Time',
       domainContext:
-        'Audio-first social and streaming platform (audio equivalent of TikTok/Instagram) supporting creator audio uploads, discovery feeds, playback states, and user engagement workflows.',
+        'Audio-first social and streaming platform supporting creator audio uploads, discovery feeds, playback states, and user engagement workflows.',
       highlights: [
         'Executed end-to-end functional, regression, smoke, boundary, and negative testing across Android and Web builds to safeguard sprint releases.',
         'Built and automated REST API test suites in Postman using JavaScript pre-request and assertion scripts to validate endpoints, authentication flows, payloads, and status codes.',
@@ -91,13 +91,13 @@ export const portfolioData = {
       ],
       tags: [
         'REST APIs',
-        'Postman (JS Scripts)',
-        'MongoDB Validation',
+        'Postman JS',
+        'MongoDB',
         'API Automation',
-        'Android & Web QA',
+        'Android & Web',
         'ADB / Logcat',
-        'Regression Testing',
-        'Appium (Basic)',
+        'Regression',
+        'Appium',
       ],
     },
   ],
@@ -111,7 +111,7 @@ export const portfolioData = {
       githubUrl: 'https://github.com/keshanjal/Company-RAG-Bot',
       liveUrl: '',
       caseStudyLabel: 'Enterprise RAG',
-      primaryTabLabel: 'QA & Edge Cases',
+      primaryTabLabel: 'Testing & Edge Cases',
       secondaryTabLabel: 'Architecture',
       techStack: [
         'Python',
@@ -168,7 +168,7 @@ export const portfolioData = {
       githubUrl: 'https://github.com/keshanjal/Article-Intelligence',
       liveUrl: '',
       caseStudyLabel: 'Browser & Web AI',
-      primaryTabLabel: 'QA & Edge Cases',
+      primaryTabLabel: 'Testing & Edge Cases',
       secondaryTabLabel: 'Architecture',
       techStack: [
         'React',
@@ -218,7 +218,7 @@ export const portfolioData = {
     },
     {
       title: 'API & MongoDB Data Consistency Suite',
-      badge: 'Backend QA • Postman • MongoDB',
+      badge: 'SDET Case Study • Postman • MongoDB',
       description:
         'End-to-end API contract and database persistence validation framework built for Speed Radio to guarantee zero state drift between REST endpoints and MongoDB collections.',
       githubUrl: '',
@@ -227,12 +227,12 @@ export const portfolioData = {
       primaryTabLabel: 'Validation Flow',
       secondaryTabLabel: 'Edge Cases',
       techStack: [
-        'Postman (JS)',
+        'Postman JS',
         'REST APIs',
         'MongoDB',
         'JSON Schema',
         'ADB / Logcat',
-        'Regression Suite',
+        'Regression',
       ],
       qaNotes: [
         'Chained Postman pre-request and post-response scripts to automate auth token injection, dynamic payload generation, and HTTP status/schema checks.',
@@ -281,23 +281,23 @@ export const portfolioData = {
         'Validating REST API contracts and end-to-end data persistence across NoSQL and SQL stores.',
       skills: [
         { name: 'REST APIs', primary: true },
-        { name: 'Postman JS Scripts', primary: true },
-        { name: 'MongoDB Validation', primary: true },
+        { name: 'Postman JS', primary: true },
+        { name: 'MongoDB', primary: true },
         { name: 'PostgreSQL', primary: false },
-        { name: 'Schema & Consistency Checks', primary: false },
+        { name: 'Schema Validation', primary: false },
       ],
     },
     {
-      title: 'QA & Test Automation',
-      badge: 'QA CORE',
+      title: 'Test Automation & Mobile',
+      badge: 'AUTOMATION',
       subtitle:
         'Owning sprint release quality across Android and Web with structured testing and automation.',
       skills: [
         { name: 'Functional & Regression', primary: true },
-        { name: 'Boundary & Negative Testing', primary: true },
-        { name: 'Bug Lifecycle & Triage', primary: false },
+        { name: 'Boundary & Negative', primary: true },
+        { name: 'Bug Triage', primary: false },
         { name: 'ADB & Logcat', primary: false },
-        { name: 'Appium (Basic)', primary: false },
+        { name: 'Appium', primary: false },
         { name: 'PyTest', primary: false },
       ],
     },

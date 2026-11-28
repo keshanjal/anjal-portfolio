@@ -101,7 +101,7 @@ export default function ProjectCard({ project }) {
                 }`}
               >
                 <ShieldCheck className="h-3 w-3 text-emerald-500" />
-                <span>{project.primaryTabLabel || 'QA & Edge Cases'}</span>
+                <span>{project.primaryTabLabel || 'Testing & Edge Cases'}</span>
               </button>
               <button
                 onClick={() => setActiveTab('secondary')}
