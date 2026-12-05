@@ -217,6 +217,63 @@ export const portfolioData = {
       ],
     },
     {
+      title: 'VisionGuard AI (Visual Regression Platform)',
+      badge: 'Computer Vision • Visual QA • FastAPI',
+      description:
+        'Automated visual regression and UI defect detection platform combining OpenCV Structural Similarity (SSIM), zero-shot CLIP triage, and a drop-in CI/CD SDK to catch layout shifts and render crashes.',
+      githubUrl: 'https://github.com/keshanjal/visionguard-ai',
+      liveUrl: '',
+      caseStudyLabel: 'Visual QA & CV',
+      primaryTabLabel: 'Testing & Edge Cases',
+      secondaryTabLabel: 'Architecture',
+      techStack: [
+        'Python',
+        'FastAPI',
+        'OpenCV',
+        'NumPy',
+        'Hugging Face CLIP',
+        'SQLite',
+        'SQLAlchemy',
+        'Pytest',
+        'GitHub Actions',
+      ],
+      qaNotes: [
+        'Validated sub-pixel anti-aliasing and Gaussian blur tolerance using calibrated SSIM thresholds (< 0.70 local cutoff) and 3x3 morphological opening to eliminate false positives on unchanged builds.',
+        'Verified dynamic region masking (ignore_regions) and pixel standard-deviation blank-screen checks (np.std < 5.0), neutralizing volatile UI zones while flagging overlapping buttons and white render crashes.',
+        'Engineered an isolated Pytest integration suite using temporary SQLite databases, in-memory ASGI transports, and mocked CLIP classifiers to verify end-to-end SDK assertions in under 10 seconds.',
+      ],
+      highlights: [
+        'Built an async FastAPI engine offloading CPU-bound OpenCV contour detection and Hugging Face CLIP semantic classification via run_in_threadpool for non-blocking concurrency.',
+        'Designed a zero-dependency /review web workbench featuring drag-to-draw ignore mask coordinate scaling, 3-pane red/blue annotated diff rendering, and an onion-skin opacity slider.',
+      ],
+      architectureFlow: [
+        {
+          step: '01 • Capture & Dispatch',
+          component: 'Python SDK (assert_visual_match) + /review UI',
+          detail:
+            'Sends candidate PNG screenshot, screen_name, viewport, and optional ignore_regions JSON coordinates to FastAPI multipart endpoints.',
+        },
+        {
+          step: '02 • Baseline & Mask Resolution',
+          component: 'SQLite + SQLAlchemy Registry',
+          detail:
+            'Fetches the approved golden baseline and saved default masks (with automatic branch fallback to main) and merges runtime ignore coordinates.',
+        },
+        {
+          step: '03 • CV Masking & SSIM Diffing',
+          component: 'OpenCV + NumPy + CLIP Classifier',
+          detail:
+            'Neutralizes masked regions, checks pixel variance for blank screens, computes Gaussian SSIM + morphological contour boxes, and runs CLIP semantic triage.',
+        },
+        {
+          step: '04 • Verdict & CI Artifact',
+          component: 'JSON Response + Annotated Diff PNG',
+          detail:
+            'Returns SSIM score, bounding boxes, and annotated Base64 diff image; on regression, the SDK saves DIFF_<viewport>_<screen>.png and fails the CI check.',
+        },
+      ],
+    },
+    {
       title: 'API & MongoDB Data Consistency Suite',
       badge: 'SDET Case Study • Postman • MongoDB',
       description:
