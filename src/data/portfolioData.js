@@ -78,7 +78,7 @@ export const portfolioData = {
     {
       company: 'Speed Radio',
       role: 'SDET',
-      period: 'Aug 2025 – Nov 2026 • Immediate Joiner',
+      period: 'July 2025 – Nov 2026 • Immediate Joiner',
       location: 'Remote / India',
       type: 'Full-Time',
       domainContext:
