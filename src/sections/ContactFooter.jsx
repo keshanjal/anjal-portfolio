@@ -31,7 +31,7 @@ function LinkedInIcon({ className = 'h-4 w-4' }) {
   );
 }
 
-export default function ContactFooter() {
+export default function ContactFooter({ onNavigate }) {
   const [copiedEmail, setCopiedEmail] = useState(false);
   const [copiedPhone, setCopiedPhone] = useState(false);
   const { profile } = portfolioData;
@@ -62,7 +62,7 @@ export default function ContactFooter() {
           {profile.footerEyebrow}
         </p>
         <h2 className="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl dark:text-white">
-         Looking for an SDET to strengthen your release quality?
+          Looking for a Python Backend & Applied AI Developer to build scalable systems?
         </h2>
         <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-slate-600 dark:text-slate-400">
           {profile.aboutHook}
@@ -87,18 +87,18 @@ export default function ContactFooter() {
           </a>
 
           <a
-  href="/resume"
-  onClick={(e) => {
-    if (onNavigate) {
-      e.preventDefault();
-      onNavigate('/resume');
-    }
-  }}
-  className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
->
-  <FileText className="h-4 w-4" />
-  <span>View Resume</span>
-</a>
+            href="/resume"
+            onClick={(e) => {
+              if (onNavigate) {
+                e.preventDefault();
+                onNavigate('/resume');
+              }
+            }}
+            className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <FileText className="h-4 w-4" />
+            <span>View Resume</span>
+          </a>
         </div>
 
         {/* Location & Click-to-Call / Copy Phone */}
@@ -140,7 +140,7 @@ export default function ContactFooter() {
 
       {/* Bottom Footer Bar: Identity + Section Links + Social Icons + Back to Top */}
       <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-slate-200/80 pt-6 text-xs text-slate-500 md:flex-row dark:border-slate-800/80 dark:text-slate-400">
-      <p>© 2026 {profile.name} • SDET — Automation, Backend & AI Testing</p>
+        <p>© 2026 {profile.name} • {profile.role}</p>
 
         {/* Quick Section Navigation */}
         <nav aria-label="Footer navigation" className="flex flex-wrap items-center justify-center gap-4 font-medium">

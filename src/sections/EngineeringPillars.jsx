@@ -8,11 +8,11 @@ export default function EngineeringPillars() {
         <div className="flex items-center gap-2.5">
           <Compass className="h-5 w-5 text-brand-navy dark:text-blue-400" />
           <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
-            How I Approach Quality & Backend Systems
+            How I Architect Backend & Applied AI Systems
           </h2>
         </div>
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-          One engineering mindset across API contracts, database persistence, mobile releases, and AI pipelines.
+          One engineering mindset across Python APIs, RAG retrieval pipelines, database integrity, and automated vision tooling.
         </p>
       </div>
 

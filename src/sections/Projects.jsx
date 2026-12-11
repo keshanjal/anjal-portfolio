@@ -10,15 +10,15 @@ export default function Projects() {
         <div className="flex items-center gap-2.5">
           <Sparkles className="h-5 w-5 text-brand-navy dark:text-blue-400" />
           <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
-            Featured Systems & Validation Case Studies
+            Featured AI & Backend Systems
           </h2>
         </div>
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-          Deployed AI applications and backend validation frameworks—switch tabs for edge-case checks or click{' '}
+          Full-stack LLM applications, RAG retrieval pipelines, and computer vision SDKs—switch tabs for engineering deep dives or click{' '}
           <span className="font-mono text-xs font-semibold text-blue-600 dark:text-blue-400">
             Data Flow
           </span>{' '}
-          to inspect the end-to-end lifecycle.
+          to inspect the end-to-end architecture.
         </p>
       </div>
 

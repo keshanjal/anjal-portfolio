@@ -13,7 +13,7 @@ export default function Skills() {
             </h2>
           </div>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-            Depth across API contracts, database persistence, test automation, and applied AI systems.
+            Depth across Python/FastAPI backend architecture, applied RAG & LLM pipelines, database integrity, and automation tooling.
           </p>
         </div>
 

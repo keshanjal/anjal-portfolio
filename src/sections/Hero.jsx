@@ -22,7 +22,7 @@ function LinkedInIcon({ className = 'h-4 w-4' }) {
   );
 }
 
-export default function Hero() {
+export default function Hero({ onNavigate }) {
   const { profile } = portfolioData;
 
   return (
@@ -57,18 +57,18 @@ export default function Hero() {
             </a>
 
             <a
-  href="/resume"
-  onClick={(e) => {
-    if (onNavigate) {
-      e.preventDefault();
-      onNavigate('/resume');
-    }
-  }}
-  className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
->
-  <FileText className="h-4 w-4" />
-  <span>View Resume</span>
-</a>
+              href="/resume"
+              onClick={(e) => {
+                if (onNavigate) {
+                  e.preventDefault();
+                  onNavigate('/resume');
+                }
+              }}
+              className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+            >
+              <FileText className="h-4 w-4" />
+              <span>View Resume</span>
+            </a>
           </div>
 
           {/* Social Links */}
@@ -103,7 +103,7 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Right Dual SDET + AI Terminal Proof (5 cols) */}
+        {/* Right Python Backend + Applied AI Terminal Proof (5 cols) */}
         <div className="lg:col-span-5">
           <TerminalWidget />
         </div>
