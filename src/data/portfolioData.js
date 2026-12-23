@@ -2,14 +2,16 @@ export const portfolioData = {
   profile: {
     name: 'Anjal Kesarwani',
     initials: 'AK',
-    role: 'Python Backend Developer • Applied AI, RAG & Automation Systems',
+    role: 'QA Engineer • SDET • API, Dataflow & Performance Testing',
     subheadline:
-      'Computer Science graduate (HBTU) with 1.5 years of SDET experience in API automation and MongoDB validation, building Python/FastAPI backends, RAG pipelines, and LLM applications—backed by 750+ solved DSA problems.',
+      'QA Engineer / SDET with 1.5 years of experience testing frontend and backend systems, RESTful APIs, dataflow and report consistency, MongoDB persistence, and JMeter load/stress performance—paired with PostgreSQL-backed full-stack & AI projects and 790+ solved C++ DSA problems.',
     aboutHook:
-      'Bringing 1.5 years of production backend, API, and automation experience alongside hands-on RAG, LLM, and computer vision systems built with Python and FastAPI. I’d love to connect and explore how I can contribute to your engineering team.',
+      'Bringing 1.5 years of QA Engineer / SDET experience across frontend/backend testing, RESTful API automation, MongoDB validation, and JMeter load testing—plus independently built PostgreSQL, RAG, and visual QA systems backed by 790+ C++ DSA problems. Open to QA Engineer, SDET, and AI Testing roles (remote or relocating to Bengaluru).',
     location: 'Prayagraj, Uttar Pradesh, India',
-    availability: 'Open to Python Backend, AI/RAG & Automation Roles • Immediate Joiner',
-    footerEyebrow: 'OPEN TO PYTHON BACKEND, AI/RAG & AUTOMATION ROLES • IMMEDIATE JOINER',
+    availability:
+      'Open to QA Engineer, SDET & AI Testing Roles • Immediate Joiner (Remote / Relocation)',
+    footerEyebrow:
+      'OPEN TO QA ENGINEER, SDET & AI TESTING ROLES • IMMEDIATE JOINER',
     email: 'anjalkesarwaniinfo@gmail.com',
     phone: '+91-7860090051',
     resumePath: '/Anjal_Resume.pdf',
@@ -22,153 +24,298 @@ export const portfolioData = {
 
   metrics: [
     {
-      label: 'Engineering Experience',
-      value: '1 Yr 5 Mos',
-      detail: 'Python APIs, Automation & QA',
+      label: 'QA / SDET Experience',
+      value: '1.5 Years',
+      detail: 'API, Backend, Dataflow & Mobile, Web QA',
     },
     {
-      label: 'AI & Automation Systems',
-      value: '3 Built',
-      detail: 'RAG, LLM Apps & CV SDK',
+      label: 'Shipped AI & Dev Apps',
+      value: '2 Live',
+      detail: 'TokenTrim & Article AI • 4 GitHub Repos',
     },
     {
       label: 'DSA Problems Solved',
-      value: '750+',
-      detail: 'Python & C++ across 4 platforms',
+      value: '790+',
+      detail: 'C++ across 4 coding platforms',
     },
     {
       label: 'CodeChef Global Peak',
       value: 'Rank 58',
-      detail: '3-Star Coder (1602 Rating)',
+      detail: 'Peak Rating 1556 (Ranks 58, 71, 140)',
     },
   ],
 
   pillars: [
     {
       id: '01',
-      title: 'Python & FastAPI Backend Engineering',
+      title: 'RESTful API & Performance Testing',
       description:
-        'Designing modular REST APIs, async worker pipelines, JWT authentication, and multi-tier Role-Based Access Control (RBAC) with SQLAlchemy and Alembic.',
-      tags: ['Python', 'FastAPI', 'REST APIs', 'JWT & RBAC'],
+        'Creating and maintaining automated API test scripts (Python, Postman JS, Newman CLI) to validate request/response cycles, auth, JSON Schemas, and edge cases—plus Apache JMeter load, stress, and scalability tests (100+ concurrent requests).',
+      tags: ['RESTful APIs', 'Postman JS', 'Newman CLI', 'JMeter'],
     },
     {
       id: '02',
-      title: 'Applied GenAI & RAG Pipelines',
+      title: 'Database & Report Consistency',
       description:
-        'Building end-to-end Retrieval-Augmented Generation systems with PDF chunking, dense embeddings, pgvector similarity search, and grounded LLM inference.',
-      tags: ['RAG & pgvector', 'LangChain', 'Groq & Ollama', 'LLM Grounding'],
+        'Validating end-to-end dataflow, accuracy, and integrity across API-to-MongoDB (NoSQL) persistence in production QA and relational PostgreSQL/SQL schemas in independently built apps, including export and report consistency checks.',
+      tags: ['MongoDB', 'PostgreSQL / SQL', 'Dataflow', 'Report Consistency'],
     },
     {
       id: '03',
-      title: 'Database Architecture & Integrity',
+      title: 'Frontend, Backend & Release QA',
       description:
-        'Structuring and auditing relational and document data models across PostgreSQL (pgvector), MongoDB, and SQLite to ensure zero state drift under concurrent traffic.',
-      tags: ['PostgreSQL', 'MongoDB', 'pgvector', 'SQLAlchemy'],
+        'Designing test plans and executing manual, functional, UI, smoke, and regression suites across Web, Android, iOS, and CMS builds against design specifications—isolating issues with Logcat, ADB, Charles Proxy, and BrowserStack.',
+      tags: ['Test Plans', 'Frontend & Backend', 'Jira / OpenProject', 'Regression'],
     },
     {
       id: '04',
-      title: 'Automation & Computer Vision Tooling',
+      title: 'AI Systems, CI/CD & Problem Solving',
       description:
-        'Engineering automated API validation suites, CI/CD quality gates, and OpenCV/CLIP visual inspection SDKs backed by 750+ solved DSA problems.',
-      tags: ['OpenCV & CLIP', 'API Automation', 'GitHub Actions', '750+ DSA'],
+        'Building and testing PostgreSQL-backed RAG, visual QA, and LLM apps with Vitest/Pytest in GitHub Actions CI/CD pipelines—backed by 790+ solved C++ DSA problems and AI-assisted testing (ChatGPT, Gemini).',
+      tags: ['CI/CD (GitHub Actions)', 'RAG & LLMs', 'Vitest / Pytest', '790+ DSA'],
     },
   ],
 
   experience: [
     {
       company: 'Speed Radio',
-      role: 'Software Development Engineer in Test (SDET)',
-      period: 'July 2025 – Nov 2026 • Immediate Joiner',
+      role: 'SDET',
+      period: 'Jul 2025 – Nov 2026 • Concluded (Company Shutdown)',
       location: 'Remote / India',
       type: 'Full-Time',
       domainContext:
-        'Audio-first social and streaming platform supporting creator audio uploads, discovery feeds, playback states, and user engagement workflows.',
+        'Audio-first social and streaming platform supporting creator audio uploads, discovery feeds, playback states, CMS workflows, and user engagement.',
       highlights: [
-        'Automated REST API validation suites using Python and JavaScript scripts (Postman) to verify endpoints, authentication headers, request payloads, JSON schemas, and HTTP status codes across production releases.',
-        'Performed end-to-end API-to-MongoDB data consistency checks, auditing document schemas, nested fields, and database state transitions across audio upload, discovery feed, and user-engagement workflows.',
-        'Built mobile UI automation scripts for Android core user journeys using Appium, UIAutomator2, and WebdriverIO alongside structured regression suites.',
-        'Executed functional, regression, smoke, boundary, and negative testing across Android and Web builds while debugging runtime crash logs and analytics events via ADB and Logcat.',
+        'Designed and executed test plans and test cases across the STLC for frontend and backend components (Web, Android, iOS, and CMS) against design specifications and functional requirements—covering manual, functional, UI, smoke, regression, boundary, and negative testing.',
+        'Created, maintained, and enhanced automated RESTful API test scripts with CLI/HTML reports (Python, Postman JS, Newman CLI) validating request/response cycles, Google OAuth 2.0/token lifecycles, contracts, JSON Schemas, and edge cases.',
+        'Validated dataflow, accuracy, and database integrity across API-to-MongoDB (NoSQL) persistence, nested document schemas, state transitions, and GA4/Firebase Analytics payloads.',
+        'Executed Apache JMeter load, stress, and scalability tests (100+ concurrent requests); maintained basic Appium, UIAutomator2, and WebdriverIO smoke scripts and isolated failures via ADB, Logcat, Charles Proxy, and BrowserStack (incl. Monkey testing).',
+        'Applied AI-assisted testing (ChatGPT, Gemini) to expand edge-case scenarios and test data, driving broader testing coverage and defect tracking in Jira and OpenProject.',
       ],
       tags: [
-        'Python & JS',
-        'REST APIs',
+        'Test Plans',
+        'RESTful APIs',
+        'Postman JS',
+        'Newman CLI',
         'MongoDB',
-        'API Automation',
-        'JSON Schema',
+        'JMeter',
         'Appium',
-        'ADB / Logcat',
-        'Android & Web',
+        'WebdriverIO',
+        'Logcat / ADB',
+        'Charles Proxy',
+        'Jira',
+      ],
+    },
+    {
+      company: 'Lumakol',
+      role: 'SDET',
+      period: 'Sep 2026 – Dec 2026',
+      location: 'Remote / India',
+      type: 'Part-Time',
+      domainContext:
+        'SaaS calling CRM platform with Web and Android dialer, lead queues, WhatsApp messaging, automation flows, data exports, and billing caps.',
+      highlights: [
+        'Tested frontend and backend Web/Android CRM workflows (dialer, leads, chat, automation, WhatsApp, and billing caps) using curl and Postman against functional requirements.',
+        'Verified export and report consistency alongside MongoDB backend validation to confirm generated outputs reflected accurate, up-to-date underlying records.',
+        'Identified, documented, and tracked defects (HTTP 500s, missing recordings, sync/push issues) in bug tracking tools (Jira, OpenProject), collaborating with developers for prompt resolution, retesting, and sign-off.',
+      ],
+      tags: [
+        'Frontend & Backend',
+        'CRM Testing',
+        'MongoDB',
+        'Report Consistency',
+        'curl & Postman',
+        'Jira',
+        'OpenProject',
+        'Bug Triage',
       ],
     },
   ],
 
   projects: [
     {
-      title: 'Article Intelligence',
-      badge: 'FastAPI • Groq LLM • Chrome Extension',
+      title: 'API & MongoDB Data Consistency Suite',
+      badge: 'SDET Case Study • Dataflow • MongoDB',
       description:
-        'Full-stack AI summarization web app and browser extension delivering low-latency multilingual article synthesis with automated web extraction resilience and CI/CD deployment.',
+        'End-to-end RESTful API contract and database persistence validation suite built at Speed Radio to verify dataflow across systems and catch state drift between API responses, MongoDB collections, and client UI.',
+      githubUrl: '',
+      liveUrl: '',
+      caseStudyLabel: 'Production Case Study',
+      primaryTabLabel: 'Validation Flow',
+      secondaryTabLabel: 'Edge Cases',
+      techStack: [
+        'Python',
+        'Postman JS',
+        'Newman CLI',
+        'RESTful APIs',
+        'MongoDB (NoSQL)',
+        'JSON Schema',
+        'Apache JMeter',
+        'ADB / Logcat',
+      ],
+      qaNotes: [
+        'Chained Postman pre-request/test scripts and Python/Newman CLI runs to automate auth token injection, request/response cycle validation, and HTTP status/JSON Schema checks.',
+        'Cross-verified API mutations directly against MongoDB documents across audio uploads, playlist updates, likes, and follower state transitions.',
+        'Correlated Android client GA4/Firebase analytics events in Logcat and Charles Proxy with backend logs to catch silent drop-offs before release sign-offs.',
+      ],
+      highlights: [
+        'Validated duplicate and rapid-fire write requests (double-taps, retry storms) and 100+ concurrent JMeter requests to catch orphaned MongoDB records or skewed engagement counters.',
+        'Executed negative and boundary payload testing—missing auth headers, invalid ObjectIDs, oversized metadata, HTTP 422s, and expired session tokens.',
+        'Caught UI-to-database state mismatches where Android/Web clients displayed optimistic updates despite backend validation failures.',
+      ],
+      architectureFlow: [
+        {
+          step: '01 • Auth & Request Chaining',
+          component: 'Postman Runner + JS Pre-Request / Newman CLI',
+          detail:
+            'Authenticates test sessions, populates dynamic request variables, and executes sequential workflow endpoints with CLI/HTML reports.',
+        },
+        {
+          step: '02 • Contract & Schema Assertion',
+          component: 'Postman / Python Test Scripts (Status, Headers & JSON)',
+          detail:
+            'Asserts HTTP status codes, response latency bounds, required fields, and strict JSON Schema data types across request/response cycles.',
+        },
+        {
+          step: '03 • MongoDB Persistence Audit',
+          component: 'MongoDB Document & State Verification',
+          detail:
+            'Queries target collections post-request to confirm nested fields, timestamps, relational IDs, and state flags updated consistently.',
+        },
+        {
+          step: '04 • Client & Load Reconciliation',
+          component: 'Android / Web UI + Logcat + Charles Proxy + JMeter',
+          detail:
+            'Confirms client UI rendering and analytics payloads match persisted database state under smoke, regression, and 100+ concurrent-request load runs.',
+        },
+      ],
+    },
+    {
+      title: 'TokenTrim (LLM Cost Optimizer)',
+      badge: 'PostgreSQL • Report Consistency • CI/CD',
+      description:
+        'No-login LLM cost optimizer covering 18 models across 6 providers via a deterministic 5-lever engine, backed by PostgreSQL (Supabase), Redis rate limiting, Vitest CI tests, and PII-stripped shareable reports.',
+      githubUrl: 'https://github.com/keshanjal/tokentrim',
+      liveUrl: 'https://tokentrim-eight.vercel.app/',
+      caseStudyLabel: 'Full-Stack & Data Integrity',
+      primaryTabLabel: 'Testing & Edge Cases',
+      secondaryTabLabel: 'Architecture',
+      techStack: [
+        'Next.js 16',
+        'TypeScript',
+        'Tailwind CSS v4',
+        'PostgreSQL (Supabase)',
+        'Upstash Redis',
+        'Resend',
+        'Zod',
+        'Recharts',
+        'Vitest',
+        'GitHub Actions',
+      ],
+      qaNotes: [
+        'Verified the deterministic 5-lever optimization engine (downgrade, caching, batching, routing, committed capacity) with 10 passing automated CI/CD unit tests in Vitest.',
+        'Tested strict Zod input validation, malformed CSV imports, and rate/spend caps (10 req/hr, $5/day) to keep APIs reliable under abuse or load spikes.',
+        'Validated shareable report consistency (/r/[slug]) and emailed exports against persisted PostgreSQL (Supabase) records, checking PII stripping across generated outputs.',
+      ],
+      highlights: [
+        'Built natural-language workload intake with Groq-to-Gemini failover, Redis caching/rate limits, and deterministic cost calculations across 18 models and 6 providers.',
+        'Added CSV import, Recharts savings breakdowns, dynamic OG cards, and emailed PII-stripped shareable reports backed by PostgreSQL (Supabase).',
+      ],
+      architectureFlow: [
+        {
+          step: '01 • Intake & Validation',
+          component: 'Next.js 16 UI + Zod Schemas + CSV Importer',
+          detail:
+            'Validates structured workload inputs and CSV uploads before routing requests through Upstash Redis rate limits (10 req/hr).',
+        },
+        {
+          step: '02 • Failover & Spend Guards',
+          component: 'Groq API → Gemini Failover ($5/day Cap)',
+          detail:
+            'Parses natural-language workload specs with automatic provider failover and enforced daily spend caps.',
+        },
+        {
+          step: '03 • Optimization & Persistence',
+          component: '5-Lever Cost Engine + PostgreSQL (Supabase)',
+          detail:
+            'Computes model savings across 18 models/6 providers and persists validated calculation records in Supabase PostgreSQL.',
+        },
+        {
+          step: '04 • Reports & CI Verification',
+          component: 'Shareable /r/[slug] + Resend + Vitest CI',
+          detail:
+            'Serves PII-stripped shareable/emailed reports and charts verified by 10 automated Vitest checks in GitHub Actions.',
+        },
+      ],
+    },
+    {
+      title: 'Article AI Intelligence',
+      badge: 'PostgreSQL • Alembic • Data Pipeline',
+      description:
+        'Multilingual (21 languages) AI research web app and Chrome extension ingesting articles, PDFs, YouTube transcripts, and podcasts (Whisper) with strict JSON Schema pipelines, [P#] citations, and PostgreSQL persistence.',
       githubUrl: 'https://github.com/keshanjal/Article-Intelligence',
       liveUrl: 'https://article-intelligence.vercel.app/',
-      caseStudyLabel: 'Applied LLM App',
-      primaryTabLabel: 'Engineering & Edge Cases',
-      secondaryTabLabel: 'System Architecture',
+      caseStudyLabel: 'Pipeline & Schema QA',
+      primaryTabLabel: 'Testing & Edge Cases',
+      secondaryTabLabel: 'Architecture',
       techStack: [
         'Python',
         'FastAPI',
         'React',
+        'PostgreSQL',
+        'Alembic',
+        'Pydantic',
         'Groq API',
         'Jina AI',
         'Chrome Extension',
-        'CI/CD',
-        'Vercel & Render',
+        'Vercel / Render',
       ],
       qaNotes: [
-        'Built resilient extraction fallbacks and DOM parsing across dynamic layouts, paywalls, redirects, and non-UTF8 web pages.',
-        'Implemented graceful error handling, retry guards, and timeout controls for upstream Groq inference rate limits and malformed URLs.',
-        'Evaluated structured prompt formatting and multilingual output consistency across long-form technical articles.',
+        'Tested Chrome extension DOM extraction resilience across dynamic layouts, paywalls, bot-protected pages, malformed URLs, and multi-source ingestion (PDFs, transcripts, audio).',
+        'Validated strict Pydantic/JSON Schema pipelines, [P#] paragraph-level citation grounding, and versioned Alembic migrations in PostgreSQL for relational data integrity.',
+        'Verified Groq inference failover/error handling for rate limits, timeouts, and multilingual output consistency across 21 languages.',
       ],
       highlights: [
-        'Integrated Groq API for low-latency multilingual LLM inference alongside Jina AI reader pipelines to extract clean markdown past boilerplate and bot-blockers.',
-        'Architected and deployed a cross-platform monorepo (React web app + Chrome Extension + FastAPI backend) with automated CI/CD across Vercel and Render.',
+        'Built multi-source ingestion (articles via Jina AI, PDFs, YouTube transcripts, and Whisper podcast transcription) serving 6 adaptive analysis lenses, live Q&A, and cross-document synthesis.',
+        'Implemented SHA-256 caching, strict JSON Schema outputs with [P#] citation grounding, and PostgreSQL/Alembic persistence deployed across Vercel and Render.',
       ],
       architectureFlow: [
         {
-          step: '01 • Client Trigger',
-          component: 'Chrome Extension Context Menu / React Web App',
+          step: '01 • Multi-Source Ingestion',
+          component: 'Chrome Extension / React App + FastAPI',
           detail:
-            'Captures active tab URL or user-pasted article link and dispatches an authenticated JSON request to the FastAPI backend.',
+            'Captures article URLs, PDFs, YouTube transcripts, or audio files while validating formats and rejecting malformed inputs.',
         },
         {
-          step: '02 • Content Extraction',
-          component: 'FastAPI + Jina AI Reader Pipeline',
+          step: '02 • Parsing & Hashing',
+          component: 'Jina AI Reader + Whisper + SHA-256 Cache',
           detail:
-            'Strips boilerplate ads and navigation into clean markdown while handling paywall blocks, redirects, and encoding edge cases.',
+            'Extracts clean paragraph-indexed markdown/transcripts and checks SHA-256 hashes to reuse cached results without duplicate inference.',
         },
         {
-          step: '03 • Low-Latency Inference',
-          component: 'Groq API LLM Orchestrator',
+          step: '03 • Strict Schema Extraction',
+          component: 'Groq API + Pydantic JSON Schema Validation',
           detail:
-            'Processes structured summarization and translation prompts with retry and timeout guards for upstream rate limits.',
+            'Produces structured 21-language insights across 6 analysis lenses with [P#] citation grounding and timeout/rate-limit handling.',
         },
         {
-          step: '04 • CI/CD Delivery',
-          component: 'Vercel Frontend + Render Backend',
+          step: '04 • Relational Persistence',
+          component: 'PostgreSQL + Alembic Migrations',
           detail:
-            'Automated GitHub monorepo deployments serve structured bullet takeaways back to the extension popup and web dashboard.',
+            'Persists structured records, citations, and live Q&A context with versioned schema migrations deployed on Vercel and Render.',
         },
       ],
     },
     {
       title: 'Company Knowledge Bot (RAG-Based AI Chatbot)',
-      badge: 'RAG • pgvector • FastAPI • RBAC',
+      badge: 'PostgreSQL • pgvector • Data Pipeline',
       description:
-        'End-to-end Retrieval-Augmented Generation (RAG) enterprise platform enabling teams to query internal PDF knowledge bases with grounded LLM responses and multi-tier role-based access control.',
+        'End-to-end Retrieval-Augmented Generation (RAG) platform enabling role-scoped PDF querying via PostgreSQL/pgvector similarity search, grounded local LLM responses (Ollama), and JWT/RBAC controls.',
       githubUrl: 'https://github.com/keshanjal/Company-RAG-Bot',
       liveUrl: '',
       caseStudyLabel: 'Enterprise RAG',
-      primaryTabLabel: 'Engineering & Edge Cases',
-      secondaryTabLabel: 'System Architecture',
+      primaryTabLabel: 'Testing & Edge Cases',
+      secondaryTabLabel: 'Architecture',
       techStack: [
         'Python',
         'FastAPI',
@@ -177,17 +324,17 @@ export const portfolioData = {
         'pgvector',
         'SQLAlchemy',
         'Alembic',
-        'JWT',
+        'JWT / RBAC',
         'Ollama',
       ],
       qaNotes: [
-        'Enforced strict retrieval grounding and tested hallucination boundaries against out-of-context queries, ambiguous prompts, and conflicting PDF chunks.',
-        'Verified multi-tier RBAC isolation (Admin, Manager, Employee), JWT token expiration, and unauthorized endpoint access across FastAPI routes.',
-        'Hardened document ingestion against corrupted/zero-byte PDFs, oversized uploads, and vector search latency under concurrent requests.',
+        'Validated retrieval grounding and hallucination boundaries by testing out-of-context queries, ambiguous prompts, and conflicting PDF chunks.',
+        'Tested multi-tier RBAC security (Admin, Manager, Employee) alongside JWT token expiration and unauthorized endpoint access across FastAPI routes.',
+        'Verified data pipeline edge cases including corrupted/empty PDFs, large uploads, and pgvector query latency under concurrent requests.',
       ],
       highlights: [
-        'Engineered an end-to-end document ingestion pipeline: PDF text extraction, recursive chunking with overlap, dense vector embeddings, and pgvector cosine-similarity search.',
-        'Built secure JWT authentication and hierarchical Role-Based Access Control (Admin, Manager, Employee) backed by PostgreSQL, SQLAlchemy, and Alembic migrations.',
+        'Engineered an end-to-end document data pipeline: PDF parsing, recursive chunking, dense vector embeddings, and PostgreSQL/pgvector cosine-similarity search.',
+        'Built secure JWT authentication and multi-tier RBAC (Admin, Manager, Employee) with SQLAlchemy/Alembic schema management and Ollama local inference.',
       ],
       architectureFlow: [
         {
@@ -217,15 +364,15 @@ export const portfolioData = {
       ],
     },
     {
-      title: 'VisionGuard AI (Visual Regression Platform & SDK)',
-      badge: 'Python SDK • OpenCV • CLIP • FastAPI',
+      title: 'VisionGuard AI (Visual Regression Platform)',
+      badge: 'Frontend Visual QA • Pytest • CI/CD',
       description:
-        'Automated visual comparison and UI anomaly detection service combining OpenCV Structural Similarity (SSIM), zero-shot CLIP triage, and a drop-in CI/CD Python SDK.',
+        'Automated frontend visual regression and UI defect detection platform combining OpenCV Structural Similarity (SSIM), zero-shot CLIP triage, and a drop-in CI/CD SDK to catch layout shifts and render crashes.',
       githubUrl: 'https://github.com/keshanjal/visionguard-ai',
       liveUrl: '',
-      caseStudyLabel: 'Computer Vision & SDK',
-      primaryTabLabel: 'Engineering & Edge Cases',
-      secondaryTabLabel: 'System Architecture',
+      caseStudyLabel: 'Visual QA & CV',
+      primaryTabLabel: 'Testing & Edge Cases',
+      secondaryTabLabel: 'Architecture',
       techStack: [
         'Python',
         'FastAPI',
@@ -238,9 +385,9 @@ export const portfolioData = {
         'GitHub Actions',
       ],
       qaNotes: [
-        'Calibrated Gaussian SSIM thresholds (< 0.70 local cutoff) and 3x3 morphological opening to filter sub-pixel anti-aliasing noise while catching layout shifts.',
-        'Implemented dynamic region masking (ignore_regions) and pixel standard-deviation blank-screen detection (np.std < 5.0) to isolate volatile UI zones.',
-        'Built an isolated Pytest integration suite using temporary SQLite databases, in-memory ASGI transports, and mocked CLIP classifiers executing in under 10 seconds.',
+        'Validated sub-pixel anti-aliasing and Gaussian blur tolerance using calibrated SSIM thresholds (< 0.70 local cutoff) and 3x3 morphological opening to reduce false positives on unchanged builds.',
+        'Verified dynamic region masking (ignore_regions) and pixel standard-deviation blank-screen checks (np.std < 5.0), neutralizing volatile UI zones while flagging overlapping buttons and white render crashes.',
+        'Engineered an isolated Pytest integration suite using temporary SQLite databases, in-memory ASGI transports, and mocked CLIP classifiers to verify end-to-end SDK assertions in under 10 seconds.',
       ],
       highlights: [
         'Built an async FastAPI engine offloading CPU-bound OpenCV contour detection and Hugging Face CLIP semantic classification via run_in_threadpool for non-blocking concurrency.',
@@ -277,58 +424,65 @@ export const portfolioData = {
 
   skillCategories: [
     {
-      title: 'Python & Backend Engineering',
-      badge: 'BACKEND & API',
+      title: 'Databases, Dataflow & APIs',
+      badge: 'DATA & API',
       subtitle:
-        'Architecting modular REST services, async concurrency, and secure role-based APIs.',
+        'Validating RESTful API contracts, request/response cycles, dataflow consistency, and database persistence.',
+      skills: [
+        { name: 'RESTful APIs', primary: true },
+        { name: 'Postman (JS) & Newman', primary: true },
+        { name: 'MongoDB (NoSQL)', primary: true },
+        { name: 'PostgreSQL / SQL', primary: true },
+        { name: 'Apache JMeter', primary: true },
+        { name: 'JSON Schema & Pydantic', primary: false },
+        { name: 'Data & Report Consistency', primary: false },
+      ],
+    },
+    {
+      title: 'QA, Automation & Debugging',
+      badge: 'TEST & QA',
+      subtitle:
+        'Owning test plans, release quality, bug tracking, and root-cause isolation across frontend and backend.',
+      skills: [
+        { name: 'Test Plans & STLC', primary: true },
+        { name: 'Frontend & Backend QA', primary: true },
+        { name: 'Load & Stress Testing', primary: true },
+        { name: 'Functional & Regression', primary: false },
+        { name: 'AI-Assisted Testing', primary: false },
+        { name: 'Vitest & Pytest', primary: false },
+        { name: 'Appium / UIAutomator2 / WDIO', primary: false },
+        { name: 'ADB, Logcat & Charles Proxy', primary: false },
+        { name: 'BrowserStack & curl', primary: false },
+      ],
+    },
+    {
+      title: 'Backend & Applied AI',
+      badge: 'AI & BACKEND',
+      subtitle:
+        'Independently building PostgreSQL-backed services, data pipelines, RAG systems, and LLM integrations.',
       skills: [
         { name: 'Python', primary: true },
         { name: 'FastAPI', primary: true },
-        { name: 'REST APIs', primary: true },
+        { name: 'Next.js, React & TypeScript', primary: false },
         { name: 'SQLAlchemy & Alembic', primary: false },
-        { name: 'JWT & RBAC', primary: false },
-        { name: 'JSON Schema Validation', primary: false },
+        { name: 'pgvector, RAG & Data Pipelines', primary: false },
+        { name: 'Upstash Redis, Zod & JWT/RBAC', primary: false },
+        { name: 'Groq, Gemini & Ollama', primary: false },
       ],
     },
     {
-      title: 'Applied AI, RAG & Vision',
-      badge: 'AI & ML',
+      title: 'Bug Tracking, DevOps & Core CS',
+      badge: 'TOOLING & CS',
       subtitle:
-        'Building grounded LLM pipelines, vector retrieval engines, and computer vision tooling.',
+        'Cross-functional defect tracking, version control, CI/CD pipelines, and algorithmic fundamentals.',
       skills: [
-        { name: 'RAG & pgvector', primary: true },
-        { name: 'LangChain', primary: true },
-        { name: 'Groq & Ollama', primary: true },
-        { name: 'OpenCV & NumPy', primary: false },
-        { name: 'Hugging Face CLIP', primary: false },
-        { name: 'LLM Grounding & Eval', primary: false },
-      ],
-    },
-    {
-      title: 'Databases & Data Integrity',
-      badge: 'DATABASES',
-      subtitle:
-        'Designing and validating relational, vector, and document persistence layers.',
-      skills: [
-        { name: 'PostgreSQL', primary: true },
-        { name: 'pgvector', primary: true },
-        { name: 'MongoDB', primary: true },
-        { name: 'SQLite', primary: false },
-        { name: 'Schema & State Audits', primary: false },
-      ],
-    },
-    {
-      title: 'Automation, DevOps & Core CS',
-      badge: 'DEVOPS & CORE',
-      subtitle:
-        'Automated testing workflows, CI/CD pipelines, and algorithmic problem solving.',
-      skills: [
-        { name: 'C++ & C (750+ DSA)', primary: true },
-        { name: 'Git & GitHub Actions', primary: true },
-        { name: 'Postman (Python & JS)', primary: false },
-        { name: 'Pytest', primary: false },
-        { name: 'Appium & WebdriverIO', primary: false },
-        { name: 'CI/CD (Vercel & Render)', primary: false },
+        { name: 'Jira & OpenProject', primary: true },
+        { name: 'Git & GitHub', primary: true },
+        { name: 'GitHub Actions (CI/CD)', primary: false },
+        { name: 'C++ (790+ DSA)', primary: true },
+        { name: 'JavaScript', primary: false },
+        { name: 'GA4 & Firebase Analytics', primary: false },
+        { name: 'Vercel & Render', primary: false },
       ],
     },
   ],
@@ -337,12 +491,12 @@ export const portfolioData = {
     {
       title: 'Competitive Programming',
       detail:
-        'Solved 750+ Data Structures & Algorithms problems in C++ and Python across CodeChef, LeetCode, CodeForces, and GeeksforGeeks.',
+        'Solved 790+ Data Structures & Algorithms problems in C++ across CodeChef, LeetCode, Codeforces, and GeeksforGeeks.',
     },
     {
       title: 'Global Contest Rankings',
       detail:
-        'Achieved Global Rank 58, 71, and 140 in official CodeChef Contests (Peak Rating: 1602, 3-Star Coder).',
+        'Achieved Global Rank 58, 71, and 140 in official CodeChef contests (Peak Rating: 1556).',
     },
     {
       title: 'LeetCode Consistency Milestone',

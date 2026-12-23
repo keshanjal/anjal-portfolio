@@ -13,13 +13,13 @@ export default function Skills() {
             </h2>
           </div>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-            Depth across Python/FastAPI backend architecture, applied RAG & LLM pipelines, database integrity, and automation tooling.
+            Frontend &amp; backend QA, RESTful APIs, dataflow and report consistency, load testing, and applied AI systems.
           </p>
         </div>
 
         <div className="inline-flex items-center gap-2 font-mono text-xs text-slate-500 dark:text-slate-400">
-          <span className="h-2 w-2 rounded-full bg-blue-500 shadow-[0_0_8px_rgba(59,130,246,0.8)]" />
-          <span>Core daily tools</span>
+          <span className="h-2 w-2 shrink-0 rounded-full bg-blue-500 shadow-[0_0_8px_rgba(59,130,246,0.8)]" />
+          <span>Core strengths</span>
         </div>
       </div>
 
@@ -46,8 +46,9 @@ export default function Skills() {
 
             <div className="mt-4 flex flex-wrap gap-2 border-t border-slate-100 pt-4 dark:border-slate-800/80">
               {category.skills.map((skill) => {
-                const skillName = typeof skill === 'string' ? skill : skill.name;
-                const isPrimary = typeof skill === 'object' && skill.primary;
+                const isObj = skill !== null && typeof skill === 'object';
+                const skillName = isObj ? skill.name : skill;
+                const isPrimary = isObj && Boolean(skill.primary);
 
                 return (
                   <span
@@ -61,8 +62,8 @@ export default function Skills() {
                     <span>{skillName}</span>
                     {isPrimary && (
                       <span
-                        title="Core daily tool"
-                        className="h-1.5 w-1.5 rounded-full bg-blue-500 shadow-[0_0_6px_rgba(59,130,246,0.9)]"
+                        title="Core strength"
+                        className="h-1.5 w-1.5 shrink-0 rounded-full bg-blue-500 shadow-[0_0_6px_rgba(59,130,246,0.9)]"
                       />
                     )}
                   </span>

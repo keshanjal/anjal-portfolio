@@ -39,15 +39,23 @@ export default function ContactFooter({ onNavigate }) {
   const dialPhone = profile.phone.replace(/[^+\d]/g, '');
 
   const copyEmail = () => {
-    navigator.clipboard.writeText(profile.email);
-    setCopiedEmail(true);
-    setTimeout(() => setCopiedEmail(false), 2000);
+    navigator.clipboard
+      ?.writeText(profile.email)
+      .then(() => {
+        setCopiedEmail(true);
+        setTimeout(() => setCopiedEmail(false), 2000);
+      })
+      .catch(() => {});
   };
 
   const copyPhone = () => {
-    navigator.clipboard.writeText(profile.phone);
-    setCopiedPhone(true);
-    setTimeout(() => setCopiedPhone(false), 2000);
+    navigator.clipboard
+      ?.writeText(profile.phone)
+      .then(() => {
+        setCopiedPhone(true);
+        setTimeout(() => setCopiedPhone(false), 2000);
+      })
+      .catch(() => {});
   };
 
   const scrollToTop = () => {
@@ -57,24 +65,25 @@ export default function ContactFooter({ onNavigate }) {
   return (
     <footer id="contact" className="mx-auto max-w-5xl px-6 pb-16 pt-12">
       {/* Main Recruiter Action Card */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm sm:p-12 dark:border-slate-800 dark:bg-[#111827]">
+      <div className="rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm transition hover:border-blue-500/40 sm:p-12 dark:border-slate-800 dark:bg-[#111827] dark:hover:border-blue-500/30">
         <p className="font-mono text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">
           {profile.footerEyebrow}
         </p>
         <h2 className="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl dark:text-white">
-          Looking for a Python Backend & Applied AI Developer to build scalable systems?
+          Looking for a QA Engineer / SDET to strengthen your release quality?
         </h2>
-        <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+        <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-slate-600 dark:text-slate-400">
           {profile.aboutHook}
         </p>
 
         {/* Primary Action Buttons */}
         <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
           <button
+            type="button"
             onClick={copyEmail}
             className="inline-flex items-center gap-2 rounded-lg bg-brand-navy px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-500"
           >
-            {copiedEmail ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
+            {copiedEmail ? <Check className="h-4 w-4 shrink-0" /> : <Copy className="h-4 w-4 shrink-0" />}
             <span>{copiedEmail ? 'Email Copied!' : profile.email}</span>
           </button>
 
@@ -82,7 +91,7 @@ export default function ContactFooter({ onNavigate }) {
             href={`mailto:${profile.email}`}
             className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
           >
-            <Mail className="h-4 w-4" />
+            <Mail className="h-4 w-4 shrink-0" />
             <span>Send Mail</span>
           </a>
 
@@ -96,7 +105,7 @@ export default function ContactFooter({ onNavigate }) {
             }}
             className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
           >
-            <FileText className="h-4 w-4" />
+            <FileText className="h-4 w-4 shrink-0" />
             <span>View Resume</span>
           </a>
         </div>
@@ -104,7 +113,7 @@ export default function ContactFooter({ onNavigate }) {
         {/* Location & Click-to-Call / Copy Phone */}
         <div className="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-xs text-slate-500 dark:text-slate-400">
           <span className="inline-flex items-center gap-1.5">
-            <MapPin className="h-3.5 w-3.5 text-slate-400" />
+            <MapPin className="h-3.5 w-3.5 shrink-0 text-slate-400" />
             <span>{profile.location}</span>
           </span>
 
@@ -116,10 +125,11 @@ export default function ContactFooter({ onNavigate }) {
               title="Call directly"
               className="inline-flex items-center gap-1 font-medium text-slate-700 transition hover:text-blue-600 dark:text-slate-300 dark:hover:text-blue-400"
             >
-              <Phone className="h-3.5 w-3.5 text-blue-500" />
+              <Phone className="h-3.5 w-3.5 shrink-0 text-blue-500" />
               <span>{profile.phone}</span>
             </a>
             <button
+              type="button"
               onClick={copyPhone}
               title="Copy phone number"
               aria-label="Copy phone number"
@@ -140,7 +150,9 @@ export default function ContactFooter({ onNavigate }) {
 
       {/* Bottom Footer Bar: Identity + Section Links + Social Icons + Back to Top */}
       <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-slate-200/80 pt-6 text-xs text-slate-500 md:flex-row dark:border-slate-800/80 dark:text-slate-400">
-        <p>© 2026 {profile.name} • {profile.role}</p>
+        <p className="text-center md:text-left">
+          © 2026 {profile.name} • {profile.role}
+        </p>
 
         {/* Quick Section Navigation */}
         <nav aria-label="Footer navigation" className="flex flex-wrap items-center justify-center gap-4 font-medium">
@@ -186,14 +198,15 @@ export default function ContactFooter({ onNavigate }) {
             href={profile.socials.codolio}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Codolio (750+ DSA)"
-            title="Codolio (750+ DSA)"
+            aria-label="Codolio (790+ DSA)"
+            title="Codolio (790+ DSA)"
             className="flex h-8 w-8 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 transition hover:border-blue-500/40 hover:text-blue-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400 dark:hover:border-blue-500/40 dark:hover:text-blue-400"
           >
             <Code2 className="h-3.5 w-3.5" />
           </a>
 
           <button
+            type="button"
             onClick={scrollToTop}
             aria-label="Back to top"
             className="ml-1 inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-3 py-1.5 font-mono text-[11px] font-medium text-slate-700 transition hover:border-blue-500/40 hover:text-blue-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-blue-500/40 dark:hover:text-blue-400"
